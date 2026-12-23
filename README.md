@@ -43,7 +43,6 @@ print(result.nu1, result.nu2, result.pvalue)
 | `statistic`, `pvalue` | Ratio of the two and its two-sided normal p-value |
 | `reject` | `True` if `pvalue < alpha` |
 
-Index estimates can be negative and are not clipped. An undefined index is returned as NaN with a warning. The test result can still be used in that case because it does not depend on the index estimates. If the test itself is undefined, `statistic` and `pvalue` are NaN and `reject` is `None`.
 
 
 
