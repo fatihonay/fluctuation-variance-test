@@ -45,17 +45,7 @@ print(result.nu1, result.nu2, result.pvalue)
 
 Index estimates can be negative and are not clipped. An undefined index is returned as NaN with a warning. The test result can still be used in that case because it does not depend on the index estimates. If the test itself is undefined, `statistic` and `pvalue` are NaN and `reject` is `None`.
 
-## Assumptions
 
-- Realizations are independent, and the two populations are independent.
-- The mean waveform and its fluctuations are confined to a known contiguous support that is shorter than the record.
-- The noise is stationary over the record. Its level and spectrum may differ between populations.
-- Gaussian data are assumed for the exact zero null mean of the contrast and for the asymptotic normal reference.
-- Each population needs at least 5 realizations. This is only the algebraic minimum: estimates vary widely and power is low when samples are small or noise is strong.
-
-The index measures fluctuation along the mean waveform. For a random gain with unit mean, it equals the gain variance. Changes in shape or latency contribute only through their projection onto the mean.
-
-Noise-level invariance means that the contrast has zero mean under the null hypothesis for any pair of noise levels. It does not guarantee the nominal false-positive rate in finite samples.
 
 ## Reproducing the figures
 
