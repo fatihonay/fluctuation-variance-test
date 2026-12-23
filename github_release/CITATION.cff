@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated letter."
+title: "Comparing Fluctuation Variance Across Populations"
+type: software
+authors:
+  - given-names: Fatih
+    family-names: Onay
+  - given-names: Oğuzhan
+    family-names: Kurnaz
+preferred-citation:
+  type: article
+  title: "A Noise-Level-Invariant Test for Comparing Fluctuation Variance Across Populations"
+  authors:
+    - given-names: Fatih
+      family-names: Onay
+    - given-names: Oğuzhan
+      family-names: Kurnaz
