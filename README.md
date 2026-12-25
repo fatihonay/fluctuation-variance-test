@@ -59,9 +59,7 @@ Each command takes a few seconds. It redraws the figure in `figures` from the st
 
 Add `--simulate` to repeat the Monte Carlo experiment with the original design and random seeds. This took about 2, 54 and 27 CPU hours for Figures 1, 2 and 3. Use `--workers 8` to run in parallel, or `--replications 50` for a shorter approximate run. Results are written to `simulated`, so the stored summaries are kept.
 
-## What the results show
 
-In Figure 1, the two populations have the same fluctuation index but different noise levels, so every reported difference is a false positive. At the nominal 5% level, the proposed test reported a difference in 0.35–5.45% of runs and was conservative under 1/f-type noise. The four reference measures, which do not correct for noise, reported one in 19–100% of runs. Figure 2 shows that the index estimate has a small median bias and, for a random gain in white noise, a variance close to the Cramér–Rao bound (ratio 0.91–1.10). In Figure 3, the threshold of each method was set to give 5% false alarms; independent runs gave 4.0–5.7% for the three methods shown. When the index of one population is doubled, the proposed test has the highest mean power at all five points. 
 ## Citation
 
 If you use this method or its implementation in your research, please cite the accompanying paper.
